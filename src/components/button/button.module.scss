@@ -1,0 +1,33 @@
+@use '@/styling/colors.scss' as c;
+
+.button {
+  padding: 0.8em;
+  margin: 0.5em;
+  font-size: 0.85rem;
+  display: flex;
+  place-items: center;
+
+  background-color: c.$bg;
+  color: c.$light;
+  border: 1px solid c.$fg;
+  border-radius: 4px;
+
+
+  &.inverted {
+    background-color: c.$fg;
+    color: c.$bg;
+  }
+
+  &:disabled {
+    opacity: 0.8 // &.inverted {
+  }
+
+
+  >svg {
+    color: inherit;
+
+    &:is(button:not(:disabled) > svg) {
+      margin-right: 0.4em;
+    }
+  }
+}

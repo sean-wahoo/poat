@@ -1,0 +1,61 @@
+@use "sass:color";
+@use "@/styling/colors.scss" as c;
+
+form.sign_in_form {
+  width: min(85%, 320px);
+  display: flex;
+  flex-flow: row-reverse nowrap;
+  place-content: center;
+  position: relative;
+
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  min-height: 264px;
+
+  >div {
+    position: relative;
+    display: flex;
+    flex-flow: column nowrap;
+    flex-grow: 1;
+    width: auto;
+    place-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    background-color: c.shades(c.$bg, "darken", 1);
+    padding: 1.2rem;
+    // margin-block: auto;
+    // top: 50%;
+    // transform: translateY(-50%)
+    //
+
+    >.back {
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      align-self: flex-start;
+      margin-top: -0.8em;
+      margin-left: -0.8em;
+      margin: -0.6em 0 0.8em -0.8em;
+      // opacity: 0.8;
+
+      &:hover {
+        cursor: pointer;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.loader {
+  rotate: 0deg;
+  animation: spin-loader 1.2s linear infinite;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes spin-loader {
+  to {
+    rotate: 360deg;
+  }
+}

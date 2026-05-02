@@ -1,0 +1,10 @@
+@use "@/styling/colors.scss" as c;
+
+nav.sidebar {
+  place-self: flex-end;
+  padding: 0.8rem;
+  border-left: 1px solid c.shades(c.$bg, lighten, 6);
+  flex-grow: 1;
+
+  box-sizing: border-box;
+}
